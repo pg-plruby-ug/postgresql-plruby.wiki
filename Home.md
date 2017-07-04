@@ -7,3 +7,6 @@ Welcome to the postgresql-plruby wiki!
 - szymonlipinski
 ## Almost
 - kfelkins-rpx (except for ".idea")
+## Some
+- Absolight
+- devrimgunduz
