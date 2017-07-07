@@ -9,7 +9,15 @@ This project was started by Guy Decoux, but he passed away in 2008. So this repo
 * PostgreSQL 7.3 or later (checked by 9.5 and 9.6)
 
 # Compatibility
+Checked on the following three systems ('3-sys').
+* Ruby 1.8.6 and PostgreSQL 9.5.x on macOS
+* Ruby 2.2.x and PostgreSQL 9.5.x on macOS
+* Ruby 2.3.x and PostgreSQL 9.6.x on Ubuntu
 
 # To Do
-* Merge patches suggested ([[merged patches]])
+* Can make on the 3-sys
+* Merge patches suggested (see [[merged patches]])
 
+# Limitation
+* Option --with-greenplum is not checked (because I do not have Greenplum) 
+* Cannot compile if the option --with-timeout is given (so option --with-main-safe-level is not checked either) 
