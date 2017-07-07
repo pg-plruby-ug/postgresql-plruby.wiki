@@ -9,13 +9,14 @@ This project was started by Guy Decoux, but he passed away in 2008. So this repo
 * PostgreSQL 7.3 or later (checked by 9.5 and 9.6)
 
 # Compatibility
-Checked on the following three systems ('3-sys').
+Checked on the following three systems.
 * Ruby 1.8.6 and PostgreSQL 9.5.x on macOS
 * Ruby 2.2.x and PostgreSQL 9.5.x on macOS
 * Ruby 2.3.x and PostgreSQL 9.6.x on Ubuntu
 
 # To Do
-* Can make on the 3-sys
+* Can make on the three system
+* pass all the tests on the three system
 * Merge patches suggested (see [[merged patches]])
 
 # Limitation
