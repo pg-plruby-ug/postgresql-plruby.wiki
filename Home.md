@@ -10,13 +10,6 @@ This project was started by Guy Decoux, but he passed away in 2008. So this repo
 
 # Compatibility
 
-# merged patches
-## All
-- yancya
-- itpubs
-- szymonlipinski
-## Almost
-- kfelkins-rpx (except for ".idea")
-## Some
-- Absolight
-- devrimgunduz
+# To Do
+* Merge patches suggested ([[merged patches]])
+
