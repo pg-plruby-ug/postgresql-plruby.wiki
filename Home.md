@@ -1,5 +1,7 @@
 Welcome to the postgresql-plruby wiki!
 
+# compatibility
+
 # merged patches
 ## All
 - yancya
