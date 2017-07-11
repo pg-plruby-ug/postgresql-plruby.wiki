@@ -13,6 +13,7 @@ Checked on the following three systems.
 * Ruby 1.8.6 and PostgreSQL 9.5.x on macOS
 * Ruby 2.2.x and PostgreSQL 9.5.x on macOS
 * Ruby 2.3.x and PostgreSQL 9.6.x on Ubuntu
+
 more details are in [[current status]]
 
 # To Do
