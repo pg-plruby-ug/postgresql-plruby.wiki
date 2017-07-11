@@ -13,9 +13,10 @@ Checked on the following three systems.
 * Ruby 1.8.6 and PostgreSQL 9.5.x on macOS
 * Ruby 2.2.x and PostgreSQL 9.5.x on macOS
 * Ruby 2.3.x and PostgreSQL 9.6.x on Ubuntu
+more details are in [[current status]]
 
 # To Do
-* Can make on the three system
+* --Can make on the three system--
 * pass all the tests on the three system
 * Merge patches suggested (see [[merged patches]])
 
