@@ -17,7 +17,7 @@ Checked on the following three systems.
 more details are in [[current status]]
 
 # To Do
-* --Can make on the three system--
+* Can make on the three system
 * pass all the tests on the three system
 * Merge patches suggested (see [[merged patches]])
 
