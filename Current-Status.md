@@ -2,14 +2,14 @@
 ## default
 | |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3
 |--------|------|-------|---|
-|make| OK |OK, but many warnings |OK |
+|make| OK | OK, but many warnings | OK |
 |make install| OK | OK | OK |
 
 ## with --disable-conversion
 | |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3
 |--------|------|-------|---|
-|make| OK |OK, but many warnings | |
-|make install| OK | OK |  |
+|make| OK | OK, but many warnings | OK |
+|make install| OK | OK | OK |
 
 ## with --with-greenplum
 I cannot check, because I do not have GreenPlum.
@@ -17,8 +17,8 @@ I cannot check, because I do not have GreenPlum.
 ## with --with-timeout=3
 | |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3
 |--------|------|-------|---|
-|make| NG | NG | |
-|make install| - | - |  |
+|make| NG | NG | NG |
+|make install| - | - | - |
 
 # Test
 | |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3|
