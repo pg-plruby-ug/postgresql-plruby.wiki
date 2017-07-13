@@ -12,11 +12,11 @@
 |make install| OK | OK | OK |
 
 ## with --with-greenplum
-I cannot check, because I do not have GreenPlum.
+I cannot check, because I do not have Greenplum.
 
 ## with --with-timeout=3
-| |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3
-|--------|------|-------|---|
+| |PG9.5+Ruby1.8|PG9.5+Ruby2.2|PG9.6+Ruby2.3|
+|--------|------|-------|-------|
 |make| NG | NG | NG |
 |make install| - | - | - |
 
