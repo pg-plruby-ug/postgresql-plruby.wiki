@@ -24,3 +24,7 @@ more details are in [[current status]]
 # Limitation
 * Option --with-greenplum is not checked (because I do not have Greenplum) 
 * Cannot compile if the option --with-timeout is given (so option --with-main-safe-level is not checked either) 
+
+# Authors and Contributors
+* Guy Decoux <ts@moulon.inra.fr> (original author, deceased in July 2008)
+* Akinori MUSHA <knu@idaemons.org>
