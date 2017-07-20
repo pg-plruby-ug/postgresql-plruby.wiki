@@ -8,6 +8,10 @@ This project was started by Guy Decoux, but he passed away in 2008. So this repo
 * Ruby 1.8.6 or later (checked by 1.8.6, 2.2.x and 2.3.x)
 * PostgreSQL 7.3 or later (checked by 9.5 and 9.6)
 
+# License
+This extension module is copyrighted free software by Guy Decoux.
+You can redistribute it and/or modify it under the same term as Ruby.
+
 # Compatibility
 Checked on the following three systems.
 * Ruby 1.8.6 and PostgreSQL 9.5.x on macOS
