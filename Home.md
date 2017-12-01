@@ -25,6 +25,8 @@ more details are in [[current status]]
 * pass all the tests on the three system
 * Merge patches suggested (see [[merged patches]])
 
+https://www.slideshare.net/SatoruKoizumi/an-invitation-to-plruby
+
 # Limitation
 * Option --with-greenplum is not checked (because I do not have Greenplum) 
 * Cannot compile if the option --with-timeout is given (so option --with-main-safe-level is not checked either) 
